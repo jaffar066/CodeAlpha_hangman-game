@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hangman</title>
+</head>
+<body style="display: flex; flex-direction: column; align-items: center; justify-content: center; font-family: Arial, sans-serif;">
+    <h1>Hangman Game</h1>
+    <p>Available words: {{ words }}</p>
+    <h2>{{ word }}</h2>
+    <p>Lives: {{ lives }}</p>
+    <p>{{ message }}</p>
+
+    <form method="POST">
+        <input type="text" name="letter" maxlength="1" required style="padding: 10px; border-radius: 8px; border: 1px solid #3f3f3f;">
+        <button type="submit" style="margin-left: 10px; border-radius: 8px; padding: 10px;">Guess</button>
+        
+    </form>
+    <form action="/reset">
+    <button type="submit" style="margin-top: 10px; border-radius: 8px; padding: 10px;">🔁 Restart Game</button>
+</form>
+</body>
+</html>
